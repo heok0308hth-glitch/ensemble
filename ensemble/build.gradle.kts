@@ -13,7 +13,7 @@ dependencies {
     api("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
     // Android ships org.json in the platform: exclude it there with
     // implementation("…:ensemble:…") { exclude(group = "org.json", module = "json") }
-    api("org.json:json:20260814")
+    api("org.json:json:20261213")
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.11.0")
 }
